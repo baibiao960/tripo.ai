@@ -1,7 +1,7 @@
 # local-tripo3d
 
-给 dsh-go 手机 App 用的本地插件：在输入框上方加一个「生成3D」按钮和一条进度状态条，
-用 Tripo 的 3D 生成 API 把一段文字变成 GLB 模型。
+给 dsh-go 手机 App 用的本地插件：**可以让 AI 生成 3D 模型**。输入框上方有「生成3D」按钮和进度状态条，
+把一段文字变成 GLB 模型（支持付费 Tripo API 和免费 three.ws）。
 
 ## 功能
 

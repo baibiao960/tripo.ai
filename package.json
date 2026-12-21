@@ -1,6 +1,6 @@
 {
   "name": "local-tripo3d",
-  "version": "0.2.9",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "main": "lib/index.js",
@@ -74,7 +74,7 @@
             "zh": "3D 设置",
             "en": "3D Settings"
           },
-          "icon": "wrench",
+          "icon": "model",
           "placement": [
             "plugin"
           ]
@@ -94,5 +94,6 @@
         }
       ]
     }
-  }
+  },
+  "description": "可以让 AI 生成 3D 模型"
 }
