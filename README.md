@@ -1,7 +1,7 @@
 # local-tripo3d
 
 给 dsh-go 手机 App 用的本地插件：**可以让 AI 生成 3D 模型**。输入框上方有「生成3D」按钮和进度状态条，
-把一段文字变成 GLB 模型（支持付费 Tripo API 和免费 three.ws）。
+把一段文字变成 GLB 模型（支持付费 Tripo API 和免费 Shap-E，免费模式不用 Key）。
 
 ## 功能
 
@@ -16,8 +16,7 @@
 - 所有按钮点击都会立即有反馈：生成按钮立刻弹「正在提交」并进入状态条进度；检测 2.4 秒内返回结果；
   操作失败会在状态条 / 面板提示里显示（不会无声卡住）
 - 设置面板的「检测已保存服务」按钮：Tripo 实际查余额接口，按可用余额（余额 − 冻结）判断，
-  有可用余额显示「连接成功」，为 0 显示「余额为零，无法生成」；three.ws 免费版只检查 Key 有没有填
-  （没填显示「Key 未配置」），填了直接生成即可，不额外请求网络
+  有可用余额显示「连接成功」，为 0 显示「余额为零，无法生成」；免费 Shap-E 不需要 Key，选好直接生成即可
 - `software/` 目录：单独存放的 v2rayNG arm64-v8a 安装包（来源与校验值见 `software/README.md`）
 - 独立的「错误报告」面板（主面板的「错误报告」按钮、插件详情入口的「错误报告」按钮，或「全部功能」里打开）：显示版本、服务、状态、
   最近错误和错误记录列表；可复制报告、发到 GitHub issue、一键修复、返回
@@ -35,20 +34,18 @@ dsh plugin --profile web add "$DSH_HOME/dsh-go/plugins/local-tripo3d"
 装好后在 dsh-go 的输入框上方能看到「生成3D」按钮；第一次点按会请求一次读取输入框文字。
 如果没出现，在 App 的「引擎」页重启引擎。
 
-## 免费模式（three.ws）
+## 免费模式（Shap-E，不用 Key）
 
-设置面板里把「生成服务」选成 **three.ws（免费）**，再填 three.ws Key 即可不花钱生成：
-1. 打开 https://three.ws 注册一个免费账号
-2. 到 https://three.ws/dashboard/api-keys 创建一个 API Key
-3. 粘贴到设置里的「three.ws Key」并保存
+设置面板里把「生成服务」选成 **Shap-E（免费，无需 Key）**，保存后直接输入框写描述点「生成3D」就行。
+它调用 Hugging Face 公开的 Shap-E 演示接口（hysts/Shap-E 的 Gradio API），不用注册、不用 Key。
 
-three.ws 免费通道是草稿画质（NVIDIA NIM TRELLIS），有免费额度限制；这个模式下 Tripo 的
-模型版本 / 精度 / 贴图 / 面数设置不生效。Key 存在 `~/.dsh/dsh-go/threews-key.txt`。
+限制：公开演示空间可能会排队/限流，画质是草稿级，生成完给的是 GLB 文件；这个模式下 Tripo 的模型版本 /
+精度 / 贴图 / 面数设置不生效。
 
 设置面板底部还有直达按钮：**国外官网** https://www.tripo3d.ai 、**国内官网** https://www.tripo3d.com 。
 
 界面里的主面板「服务」行、设置页顶部「当前服务」、检测结果都会明确标注
-**付费 Tripo** 或 **免费 three.ws**；检测按钮只检测已保存的服务（改了设置先保存再检测）。
+**付费 Tripo** 或 **免费 Shap-E**；检测按钮只检测已保存的服务（改了设置先保存再检测）。
 
 ## API Key（不会写进仓库）
 
@@ -58,7 +55,7 @@ Key 不写进插件代码。在设置面板里填的 Key 会保存在手机本�
 1. 环境变量 `TRIPO_API_KEY`
 2. `$DSH_HOME/dsh-go/tripo-key.txt`
 
-不会去读其他渠道 / 其他插件的凭据。three.ws Key 同理（`THREE_WS_KEY` 环境变量或 `threews-key.txt`）。
+不会去读其他渠道 / 其他插件的凭据。
 
 检测和生成都用这里读到的 Key：没在设置里保存过 Key 时，检测会直接显示「Tripo Key 未配置」。
 
