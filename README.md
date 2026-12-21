@@ -28,6 +28,16 @@ dsh plugin --profile web add "$DSH_HOME/dsh-go/plugins/local-tripo3d"
 装好后在 dsh-go 的输入框上方能看到「生成3D」按钮；第一次点按会请求一次读取输入框文字。
 如果没出现，在 App 的「引擎」页重启引擎。
 
+## 免费模式（three.ws）
+
+设置面板里把「生成服务」选成 **three.ws（免费）**，再填 three.ws Key 即可不花钱生成：
+1. 打开 https://three.ws 注册一个免费账号
+2. 到 https://three.ws/dashboard/api-keys 创建一个 API Key
+3. 粘贴到设置里的「three.ws Key」并保存
+
+three.ws 免费通道是草稿画质（NVIDIA NIM TRELLIS），有免费额度限制；这个模式下 Tripo 的
+模型版本 / 精度 / 贴图 / 面数设置不生效。Key 存在 `~/.dsh/dsh-go/threews-key.txt`。
+
 ## API Key（不会写进仓库）
 
 插件不保存 Key，只在调用时临时读取，按以下顺序取第一个可用的：
