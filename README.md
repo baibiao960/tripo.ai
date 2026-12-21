@@ -11,6 +11,8 @@
   `/sdcard/Download/DSH-Go/tripo/`
 - 设置面板：可以填 API Key、选接口（海外 / 国内）、选 3D 精度（标准 / 精细 / 极致）、
   设面数上限（0 = 自适应）；也可在 `全部功能` 里直接打开「3D 设置」
+- 主面板的「软件下载」按钮：打开 Tripo 官方 App 下载页（https://www.tripo3d.ai/tripo-app）
+- `software/` 目录：单独存放的 v2rayNG arm64-v8a 安装包（来源与校验值见 `software/README.md`）
 
 ## 安装
 
