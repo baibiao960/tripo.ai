@@ -40,7 +40,7 @@ dsh plugin --profile web add "$DSH_HOME/dsh-go/plugins/local-tripo3d"
 它调用 Hugging Face 公开的 Shap-E 演示接口（hysts/Shap-E 的 Gradio API），不用注册、不用 Key。
 
 限制：公开演示空间可能会排队/限流，画质是草稿级，生成完给的是 GLB 文件；这个模式下 Tripo 的模型版本 /
-精度 / 贴图 / 面数设置不生效。
+精度 / 贴图 / 面数设置不生效。免费 GLB 下载后会自动补上默认材质（双面渲染）和顶点法线，避免在查看器里缺材质看不见。
 
 设置面板底部还有直达按钮：**国外官网** https://www.tripo3d.ai 、**国内官网** https://www.tripo3d.com 。
 
