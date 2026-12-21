@@ -71,3 +71,8 @@ node "$DSH_HOME/skills/dsh-go-plugin/kit/bin/check.mjs" "$DSH_HOME/dsh-go/plugin
 ## 许可
 
 MIT
+
+
+## 版本约定
+
+每次更新插件都提升一次 `package.json` 的 `version`（如 0.2.0 → 0.2.1），错误报告和设置页会显示当前版本。
