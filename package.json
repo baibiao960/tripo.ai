@@ -1,6 +1,6 @@
 {
   "name": "local-tripo3d",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "private": true,
   "type": "module",
   "main": "lib/index.js",
@@ -77,6 +77,19 @@
           "icon": "wrench",
           "placement": [
             "plugin"
+          ]
+        },
+        {
+          "id": "tripo3d-errors",
+          "title": {
+            "zh": "错误报告",
+            "en": "Errors"
+          },
+          "icon": "bug",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
           ]
         }
       ]
