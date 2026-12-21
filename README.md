@@ -13,6 +13,7 @@
   3D 精度（标准 / 精细 / 极致）、面数上限（0 = 自适应）、贴图 / PBR 开关；
   也可在 `全部功能` 里直接打开「3D 设置」
 - 主面板的「软件下载」按钮：打开 Tripo 官方 App 下载页（https://www.tripo3d.ai/tripo-app）
+- 设置面板的「检测当前服务」按钮：Tripo 检查 Key 与余额，three.ws 检查 Key 是否有效，结果显示在设置页
 - `software/` 目录：单独存放的 v2rayNG arm64-v8a 安装包（来源与校验值见 `software/README.md`）
 - 主面板的「错误报告」按钮：复制最近错误记录（不含 API Key），可直接发给作者；
   「发到 GitHub」会打开带报告内容的 issue 页面；「一键修复」重置卡住的状态、清掉残缺 .part 文件、重写无效配置
