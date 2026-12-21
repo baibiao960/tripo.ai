@@ -45,6 +45,9 @@ three.ws 免费通道是草稿画质（NVIDIA NIM TRELLIS），有免费额度�
 
 设置面板底部还有直达按钮：**国外官网** https://www.tripo3d.ai 、**国内官网** https://www.tripo3d.com 。
 
+界面里的主面板「服务」行、设置页顶部「当前服务」、检测结果都会明确标注
+**付费 Tripo** 或 **免费 three.ws**；检测按钮只检测已保存的服务（改了设置先保存再检测）。
+
 ## API Key（不会写进仓库）
 
 Key 不写进插件代码。在设置面板里填的 Key 会保存在手机本地 `$DSH_HOME/dsh-go/tripo-key.txt`（权限 600），
