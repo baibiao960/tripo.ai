@@ -46,11 +46,15 @@ three.ws 免费通道是草稿画质（NVIDIA NIM TRELLIS），有免费额度�
 
 ## API Key（不会写进仓库）
 
-插件不保存 Key，只在调用时临时读取，按以下顺序取第一个可用的：
+Key 不写进插件代码。在设置面板里填的 Key 会保存在手机本地 `$DSH_HOME/dsh-go/tripo-key.txt`（权限 600），
+读取顺序：
 
 1. 环境变量 `TRIPO_API_KEY`
-2. `$DSH_HOME/dsh-go/tripo-key.txt`（文件里只写一行 Key）
-3. `$DSH_HOME/.credentials.yaml` 中的 `refs.CUSTOM_DEEP_API_KEY`
+2. `$DSH_HOME/dsh-go/tripo-key.txt`
+
+不会去读其他渠道 / 其他插件的凭据。three.ws Key 同理（`THREE_WS_KEY` 环境变量或 `threews-key.txt`）。
+
+检测和生成都用这里读到的 Key：没在设置里保存过 Key 时，检测会直接显示「Tripo Key 未配置」。
 
 默认使用 Tripo 海外接口 `https://openapi.tripo3d.ai/v3`；
 设置环境变量 `TRIPO_REGION=cn` 可切到国内接口 `https://openapi.tripo3d.com/v3`。
