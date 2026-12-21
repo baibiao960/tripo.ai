@@ -30,6 +30,12 @@
           "title": { "zh": "3D 生成", "en": "3D Gen" },
           "icon": "model",
           "placement": ["session.tab", "features", "chat.panel"]
+        },
+        {
+          "id": "tripo3d-settings",
+          "title": { "zh": "3D 设置", "en": "3D Settings" },
+          "icon": "wrench",
+          "placement": ["session.tab", "features", "chat.panel"]
         }
       ]
     }
