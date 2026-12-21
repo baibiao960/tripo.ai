@@ -42,6 +42,11 @@ dsh plugin --profile web add "$DSH_HOME/dsh-go/plugins/local-tripo3d"
 限制：公开演示空间可能会排队/限流，画质是草稿级，生成完给的是 GLB 文件；这个模式下 Tripo 的模型版本 /
 精度 / 贴图 / 面数设置不生效。免费 GLB 下载后会自动补上默认材质（双面渲染）和顶点法线，避免在查看器里缺材质看不见。
 
+匿名 ZeroGPU 额度用完时会提示「免费额度已用完」：换一个 VPN 节点，或在设置里填一个免费的 Hugging Face Token
+（在 https://huggingface.co/settings/tokens 创建，存在 `~/.dsh/dsh-go/hf-token.txt`，可选）可继续生成。
+
+「检测已保存服务」最长会等 25 秒（慢网络不会误报超时），期间按钮显示「检测中…」，结果会显示在设置页。
+
 设置面板底部还有直达按钮：**国外官网** https://www.tripo3d.ai 、**国内官网** https://www.tripo3d.com 。
 
 界面里的主面板「服务」行、设置页顶部「当前服务」、检测结果都会明确标注
