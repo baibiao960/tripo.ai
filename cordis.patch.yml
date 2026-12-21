@@ -1,0 +1,4 @@
+# id: 本插件在组合里的唯一 id；name 必须等于 package.json 的 name。
+- insert:
+    - id: local-tripo3d
+      name: local-tripo3d

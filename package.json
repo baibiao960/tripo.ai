@@ -1,0 +1,37 @@
+{
+  "name": "local-tripo3d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "3D 生成", "en": "3D Gen" },
+    "icon": "model",
+    "wants": ["draft"],
+    "contributes": {
+      "composer.actions": [
+        { "id": "tripo3d-gen", "label": { "zh": "生成3D", "en": "3D model" }, "icon": "sparkle" }
+      ],
+      "composer.strip": [
+        { "id": "tripo3d-status", "icon": "model", "text": "3D 生成", "panel": "tripo3d-panel" }
+      ],
+      "panels": [
+        {
+          "id": "tripo3d-panel",
+          "title": { "zh": "3D 生成", "en": "3D Gen" },
+          "icon": "model",
+          "placement": ["session.tab", "features", "chat.panel"]
+        }
+      ]
+    }
+  }
+}

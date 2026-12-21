@@ -1,0 +1,54 @@
+# local-tripo3d
+
+给 dsh-go 手机 App 用的本地插件：在输入框上方加一个「生成3D」按钮和一条进度状态条，
+用 Tripo 的 3D 生成 API 把一段文字变成 GLB 模型。
+
+## 功能
+
+- 输入框上方胶囊按钮「生成3D」：读取输入框里的描述，提交 Tripo 文生 3D 任务（不会自动发送对话）
+- 状态条：显示任务进度（生成中 xx% / 完成 / 失败）
+- 面板：查看状态、描述、任务号，下载模型（GLB）和预览图（WebP）到
+  `/sdcard/Download/DSH-Go/tripo/`
+
+## 安装
+
+插件目录放到 `$DSH_HOME/dsh-go/plugins/local-tripo3d`（默认 `~/.dsh/dsh-go/plugins/`），然后：
+
+```sh
+dsh plugin --profile web add "$DSH_HOME/dsh-go/plugins/local-tripo3d"
+```
+
+装好后在 dsh-go 的输入框上方能看到「生成3D」按钮；第一次点按会请求一次读取输入框文字。
+如果没出现，在 App 的「引擎」页重启引擎。
+
+## API Key（不会写进仓库）
+
+插件不保存 Key，只在调用时临时读取，按以下顺序取第一个可用的：
+
+1. 环境变量 `TRIPO_API_KEY`
+2. `$DSH_HOME/dsh-go/tripo-key.txt`（文件里只写一行 Key）
+3. `$DSH_HOME/.credentials.yaml` 中的 `refs.CUSTOM_DEEP_API_KEY`
+
+默认使用 Tripo 海外接口 `https://openapi.tripo3d.ai/v3`；
+设置环境变量 `TRIPO_REGION=cn` 可切到国内接口 `https://openapi.tripo3d.com/v3`。
+
+模型默认 `v3.1-20260211`（可在 `lib/index.js` 顶部的 `MODEL` 修改）。
+
+## 开发检查
+
+```sh
+node "$DSH_HOME/skills/dsh-go-plugin/kit/bin/check.mjs" "$DSH_HOME/dsh-go/plugins/local-tripo3d" --load --lang zh
+```
+
+修改 `lib/` 里的代码后，需要在 App 的「引擎」页重启引擎才生效。
+
+## 文件
+
+- `package.json` — 插件清单（dsh-go 原生界面声明）
+- `cordis.patch.yml` — DSH 组合补丁
+- `lib/index.js` — 插件逻辑（调用 Tripo API、状态条、面板）
+- `README.md`
+
+## 许可
+
+MIT
