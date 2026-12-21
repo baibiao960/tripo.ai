@@ -14,28 +14,60 @@
   },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "3D 生成", "en": "3D Gen" },
+    "title": {
+      "zh": "3D 生成",
+      "en": "3D Gen"
+    },
     "icon": "model",
-    "wants": ["draft"],
+    "wants": [
+      "draft"
+    ],
     "contributes": {
       "composer.actions": [
-        { "id": "tripo3d-gen", "label": { "zh": "生成3D", "en": "3D model" }, "icon": "sparkle" }
+        {
+          "id": "tripo3d-gen",
+          "label": {
+            "zh": "生成3D",
+            "en": "3D model"
+          },
+          "icon": "sparkle"
+        }
       ],
       "composer.strip": [
-        { "id": "tripo3d-status", "icon": "model", "text": "3D 生成", "panel": "tripo3d-panel" }
+        {
+          "id": "tripo3d-status",
+          "icon": "model",
+          "text": "3D 生成",
+          "panel": "tripo3d-panel"
+        }
       ],
       "panels": [
         {
           "id": "tripo3d-panel",
-          "title": { "zh": "3D 生成", "en": "3D Gen" },
+          "title": {
+            "zh": "3D 生成",
+            "en": "3D Gen"
+          },
           "icon": "model",
-          "placement": ["session.tab", "features", "chat.panel"]
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
         },
         {
           "id": "tripo3d-settings",
-          "title": { "zh": "3D 设置", "en": "3D Settings" },
+          "title": {
+            "zh": "3D 设置",
+            "en": "3D Settings"
+          },
           "icon": "wrench",
-          "placement": ["session.tab", "features", "chat.panel"]
+          "placement": [
+            "plugin",
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
         }
       ]
     }
