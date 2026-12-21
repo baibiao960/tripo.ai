@@ -63,10 +63,20 @@
           },
           "icon": "wrench",
           "placement": [
-            "plugin",
             "session.tab",
             "features",
             "chat.panel"
+          ]
+        },
+        {
+          "id": "tripo3d-plugin-settings",
+          "title": {
+            "zh": "3D 设置",
+            "en": "3D Settings"
+          },
+          "icon": "wrench",
+          "placement": [
+            "plugin"
           ]
         }
       ]
