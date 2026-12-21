@@ -38,6 +38,8 @@ dsh plugin --profile web add "$DSH_HOME/dsh-go/plugins/local-tripo3d"
 three.ws 免费通道是草稿画质（NVIDIA NIM TRELLIS），有免费额度限制；这个模式下 Tripo 的
 模型版本 / 精度 / 贴图 / 面数设置不生效。Key 存在 `~/.dsh/dsh-go/threews-key.txt`。
 
+设置面板底部还有直达按钮：**国外官网** https://www.tripo3d.ai 、**国内官网** https://www.tripo3d.com 。
+
 ## API Key（不会写进仓库）
 
 插件不保存 Key，只在调用时临时读取，按以下顺序取第一个可用的：
