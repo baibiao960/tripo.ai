@@ -1,7 +1,6 @@
 {
   "name": "local-tripo3d",
   "version": "0.3.6",
-  "private": true,
   "type": "module",
   "main": "lib/index.js",
   "dsh": {
@@ -95,5 +94,28 @@
       ]
     }
   },
-  "description": "可以让 AI 生成 3D 模型"
+  "description": "可以让 AI 生成 3D 模型",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/baibiao960/tripo.ai.git"
+  },
+  "homepage": "https://github.com/baibiao960/tripo.ai",
+  "bugs": {
+    "url": "https://github.com/baibiao960/tripo.ai/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "dsh-go",
+    "3d",
+    "3d-model",
+    "tripo",
+    "ai"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ]
 }
