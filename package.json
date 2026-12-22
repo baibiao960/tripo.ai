@@ -1,6 +1,6 @@
 {
   "name": "local-tripo3d",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "main": "lib/index.js",
   "dsh": {
@@ -104,6 +104,67 @@
             "features",
             "chat.panel"
           ]
+        }
+      ],
+      "settings.items": [
+        {
+          "id": "tripo-provider",
+          "group": "plugins",
+          "kind": "select",
+          "label": {
+            "zh": "生成服务",
+            "en": "3D provider"
+          },
+          "options": [
+            {
+              "label": {
+                "zh": "免费 Shap-E（无需 Key）",
+                "en": "Free Shap-E (no key)"
+              },
+              "value": "free"
+            },
+            {
+              "label": {
+                "zh": "付费 Tripo",
+                "en": "Paid Tripo"
+              },
+              "value": "tripo"
+            }
+          ],
+          "defaultValue": "free"
+        },
+        {
+          "id": "tripo-settings-open",
+          "group": "plugins",
+          "kind": "panel",
+          "label": {
+            "zh": "3D 设置",
+            "en": "3D settings"
+          },
+          "icon": "wrench",
+          "panel": "tripo3d-settings"
+        },
+        {
+          "id": "tripo-generate-open",
+          "group": "plugins",
+          "kind": "panel",
+          "label": {
+            "zh": "3D 生成",
+            "en": "3D generation"
+          },
+          "icon": "model",
+          "panel": "tripo3d-panel"
+        },
+        {
+          "id": "tripo-errors-open",
+          "group": "plugins",
+          "kind": "panel",
+          "label": {
+            "zh": "错误报告",
+            "en": "Errors"
+          },
+          "icon": "bug",
+          "panel": "tripo3d-errors"
         }
       ]
     }
