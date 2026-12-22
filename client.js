@@ -193,6 +193,17 @@
             inject: function () { return {} },
           }, Panel)
         })
+        // Older DSH Web hosts (e.g. DSH 0.2.1) don't have plugins.bundle.config:
+        // expose the same page as a Settings section so it stays reachable.
+        ctx.slots.inject('settings.section', function () {
+          return ctx.slots.register({
+            name: 'settings.section',
+            id: 'local-tripo3d-settings',
+            order: 90,
+            label: function () { return '3D 生成' },
+            inject: function () { return {} },
+          }, Panel)
+        })
       }
 
       module.exports = { name: 'local-tripo3d-client', inject: ['slots'], apply: apply }

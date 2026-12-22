@@ -1,6 +1,6 @@
 {
   "name": "local-tripo3d",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "type": "module",
   "main": "lib/index.js",
   "dsh": {
